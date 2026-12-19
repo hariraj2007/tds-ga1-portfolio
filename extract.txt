@@ -1,0 +1,25 @@
+Assignment ID: ef3a8758275d8ba3425f63f3
+Deadline: 20/12/2026, 06:02:00 IST
+
+How to extract the values (instructions another agent can follow):
+1. Open the GA6 assignment page signed in, go to Question 2 "The chart without a CSV", and open the chart. Note the assignment ID and deadline shown on the chart.
+2. The chart is "Daily revenue". Do not estimate from the axis.
+3. Use the chart's date-range (zoom) control to zoom into three groups in turn: D01-D04, then D05-D08, then D09-D12.
+4. In each zoomed view, select/click each date button (D01, D02, ... D12) one at a time and read the exact whole-dollar revenue from the per-date display beneath the chart (shown as "Dxx - USD" followed by the digits).
+5. Repeat steps 3-4 a second time, re-selecting every date, and confirm all 12 second readings match the first.
+6. Publish report.json as {"assignment":"<ID shown on chart>","values":{"D01":<int>,...,"D12":<int>}} with whole-dollar integers, plus README.md and this extract.txt, in one GitHub commit, with report.json at the repository root.
+7. Submit a public GitHub link to report.json that includes the full 40-character commit ID (not a branch name) in Question 2 before the deadline, then verify the score/status shown.
+
+Extracted values (read twice, all matched):
+D01 27865
+D02 24920
+D03 95012
+D04 54843
+D05 29510
+D06 73042
+D07 40589
+D08 46240
+D09 42500
+D10 51828
+D11 17741
+D12 72121
