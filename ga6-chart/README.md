@@ -1,3 +1,12 @@
-# TDS GA6 Question 2
+# TDS GA6 — The chart without a CSV
 
-Workspace for "The chart without a CSV". The recovered chart data will be published here when a chart opens.
+Recovered daily revenue values for all 12 dates (D01–D12) from the chart
+that opened on 19 December 2026.
+
+- `report.json` — the report: a JSON object with `assignment` (the ID shown
+  on the chart) and `values` (date codes mapped to whole-dollar integers).
+- `extract.txt` — the extraction instructions another agent can follow to
+  reproduce these values.
+
+Values are exact whole dollars read from the chart's per-date value display,
+not rounded axis estimates.

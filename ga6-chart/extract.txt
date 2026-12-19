@@ -1,0 +1,32 @@
+How to extract the exact revenue values from the GA6 chart
+==========================================================
+
+1. Open the TDS GA6 assignment page while signed in, and go to Question 2,
+   "The chart without a CSV". If it says "Open now", click "Open your chart".
+   (Do not publish the chart link: it contains sign-in parameters.)
+
+2. On the chart page ("Daily revenue"), note the Assignment ID shown under
+   the title. It goes in report.json as "assignment".
+
+3. The chart is a vertical bar chart with a "Week" dropdown:
+   - Week 1 shows dates D01-D06.
+   - Week 2 shows dates D07-D12.
+   Report all dates from both weeks.
+
+4. For each date, click the bar or the date button below the chart. The page
+   then displays "<code> - USD" plus the exact value as a digit image.
+   Read every digit carefully; this is the exact whole-dollar value, not a
+   rounded estimate from the 0k-100k axis. Cross-check each value against
+   the bar height relative to the axis ticks (0k, 25k, 50k, 75k, 100k).
+
+5. Record the 12 values as whole-dollar integers in report.json:
+   {"assignment":"<ID from the chart>","values":{"D01":<int>,"D02":<int>,
+   ...,"D12":<int>}}
+
+6. Publish report.json, README.md and extract.txt on GitHub in the same
+   commit, then submit a public GitHub permalink to report.json that
+   includes the full commit ID (not a branch name) in Question 2 before the
+   chart deadline. You can submit again while the chart is open; the best
+   mark across all charts counts.
+
+Never publish sign-in links, tokens or student emails.
