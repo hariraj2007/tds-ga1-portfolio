@@ -10,3 +10,5 @@ that opened on 19 December 2026.
 
 Values are exact whole dollars read from the chart's per-date value display,
 not rounded axis estimates.
+
+Watch is active for the next chart opening; files will be updated with the new assignment ID and values, then submitted.
